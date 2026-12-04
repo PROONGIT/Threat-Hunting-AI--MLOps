@@ -132,6 +132,6 @@ docker compose logs -f celery
 
 ---
 
-https://github.com/user-attachments/assets/8f5ce8d0-dd48-4f41-ae1d-5e5f25fc76a6
+https://github.com/user-attachments/assets/127e060e-b349-4547-a336-10369322135e
 
 ---
