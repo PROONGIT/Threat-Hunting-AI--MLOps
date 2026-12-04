@@ -1,2 +1,4 @@
 # Threat-Hunting-AI-MLOps-
-"Threat-Hunting-AI", IA de détection des anomalies en temps réel à partir des logs du Système d'Informations que j'ai développé et déployé. 
+"Threat-Hunting-AI", IA de détection des anomalies en temps réel à partir des logs du Système d'Informations. 
+
+MLOps - J'ai réalisé et déployé "Threat-Hunting-AI", un IA qui détecte en temps réel les anomalies dans les logs. "Threat-Hunting-AI" utilise deux modèles non supervisés de Machine Learning "Isolation Forest" et "One-Class-SVM" pour identifier les anomalies à partir des logs du Système d'Information. Les output (prédictions) de l'IA sont enregistrés en temps réels avec des id, avec une technologie permettant de consulter les prédictions à partir de leurs id. L'ingestion des données, leur prétraitement, l'entraînement des modèles, la détection des anomalies sont automatisés via service Docker. "Threat-Hunting-AI" peut être déployé sur Windows tout comme Linux. 
