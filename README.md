@@ -11,6 +11,45 @@ Détection d'anomalies avec le Machine Learning - Déploiement du modèle ML
 NB. Supprimer le sous-dossier "/logs
 /__pycache__" ainsi que les fichiers ".env", "data/logs_dataset.csv", "data/logs_preprocessed.csv", "figures/anomaly_scores_histograms", "models/isolation_forest.joblib" et "models/one_class_svm.joblib" avant d'exécuter le projet car ces fichiers seront automatiquement générés comme étapes de l'implémentation.
 
+````text
+├📂data
+  ├─logs_dataset.csv
+  ├─logs_preprocessed.csv
+├📂figures
+  ├─anomaly_scores_histograms.png
+├📂logs
+  ├📂__pycache__
+    ├─__init__.cpython-314.pyc
+    ├─constant.cpython-314.pyc
+    ├─preprocessing.cpython-314.pyc
+    ├─training.cpython-314.pyc
+  ├─__init__.py
+  ├─constant.py
+  ├─logs_generator.py
+  ├─preprocessing.py
+  ├─training.py
+├📂models
+  ├─isolation_forest.joblib
+  ├─one_class_svm.joblib
+├📂src
+  ├📂__pycache__
+    ├─__init__.cpython-314.pyc
+    ├─main.cpython-314.pyc
+  ├─__init__.py
+  ├─logs_simulator.py
+  ├─main.py
+├─.env
+├─.env.example
+├─.gitignore
+├─Dockerfile
+├─README.md
+├─docker-compose.yml
+├─poetry.lock
+├─pyproject.toml
+````
+
+---
+
 ## Création de l'environnement
 
 ### 1. Ajouter poetry aux variables d'environnement 
